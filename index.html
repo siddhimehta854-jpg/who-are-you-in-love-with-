@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who Are You In Love?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="particle-layer"></div>
+    <div id="popper-container"></div>
+    <div class="container breathing">
+        <div class="top-bar">
+            <div id="audio-controls">
+                <button id="mute-btn">Mute</button>
+            </div>
+        </div>
+        <h1>Discover Who You Truly Are In Love</h1>
+        <div id="progress-panel" class="hidden">
+            <div id="progress-label">Getting closer to your patterns…</div>
+            <div id="progress-bar"><div id="progress-fill"></div></div>
+        </div>
+        <div id="heart-transition">❤️</div>
+        <div id="interview-section">
+            <div id="question-container">
+                <p id="question">Welcome! Let's start uncovering who you are in love. Click "Start" to begin.</p>
+                <div id="options-container"></div>
+                <div class="button-row">
+                    <button id="back-btn" style="display: none;">Back</button>
+                    <button id="submit-btn" style="display: none;">Submit</button>
+                    <button id="start-btn">Start</button>
+                </div>
+            </div>
+        </div>
+        <div id="results" style="display: none;">
+            <h2>Your Love Profile</h2>
+            <div id="couple"></div>
+            <div id="heart-map">
+                <div class="map-point" id="warmth-point"><div class="pulse"></div><span>Warmth</span></div>
+                <div class="map-point" id="intensity-point"><div class="pulse"></div><span>Intensity</span></div>
+                <div class="map-point" id="vulnerability-point"><div class="pulse"></div><span>Vulnerability</span></div>
+                <div class="map-point" id="avoidance-point"><div class="pulse"></div><span>Avoidance</span></div>
+            </div>
+            <div id="memory-note" class="memory-note hidden"></div>
+            <div id="result-sections">
+                <div class="result-card hidden" id="pattern-card"><h3>Your Pattern</h3><p id="pattern-text"></p></div>
+                <div class="result-card hidden" id="blindspot-card"><h3>Your Blind Spot</h3><p id="blindspot-text"></p></div>
+                <div class="result-card hidden" id="truth-card"><h3>The Truth You Avoid</h3><p id="truth-text"></p></div>
+                <div class="result-card hidden" id="need-card"><h3>The Love You Actually Need</h3><p id="need-text"></p></div>
+            </div>
+            <p id="character" class="result-summary"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
